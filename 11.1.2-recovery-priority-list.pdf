@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /MediaBox [0 0 842 595] /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2348 >>
+stream
+0.02 0.42 0.43 rg BT /F1 10 Tf 34 562 Td (NORTHGATE FAMILY CLINIC     /     11.1.2                                         FRANK CRUMP) Tj ET
+0.07 0.2 0.31 rg BT /F1 24 Tf 34 529 Td (Restoring clinical services) Tj ET
+0.02 0.42 0.43 rg 34 515 774 2 re f
+0.07 0.2 0.31 rg 34 463 236 25 re f
+1 1 1 rg BT /F1 13 Tf 40 471 Td (Order and asset) Tj ET
+0.07 0.2 0.31 rg 271 463 536 25 re f
+1 1 1 rg BT /F1 13 Tf 277 471 Td (Reason and acceptance check) Tj ET
+0.89 0.95 0.95 rg 34 421 236 41 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 445 Td (1  Power and internet) Tj ET
+0.89 0.95 0.95 rg 271 421 536 41 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 445 Td (Confirm stable power and a working line before reconnecting network) Tj ET
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 429 Td (equipment.) Tj ET
+0.95 0.97 0.98 rg 34 395 236 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 403 Td (2  Router and staff Wi-Fi) Tj ET
+0.95 0.97 0.98 rg 271 395 536 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 403 Td (Verify a staff device can reach the cloud. Keep guests isolated.) Tj ET
+0.89 0.95 0.95 rg 34 369 236 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 377 Td (3  Reception desktops) Tj ET
+0.89 0.95 0.95 rg 271 369 536 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 377 Td (Check a named user can sign in and open the appointment system.) Tj ET
+0.95 0.97 0.98 rg 34 343 236 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 351 Td (4  Cloud EHR) Tj ET
+0.95 0.97 0.98 rg 271 343 536 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 351 Td (Have a clinician open a test chart and verify safe prescribing access.) Tj ET
+0.89 0.95 0.95 rg 34 317 236 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 325 Td (5  ECG machine) Tj ET
+0.89 0.95 0.95 rg 271 317 536 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 325 Td (Confirm an authorised test upload reaches the correct test record.) Tj ET
+0.95 0.97 0.98 rg 34 291 236 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 40 299 Td (6  Microsoft 365) Tj ET
+0.95 0.97 0.98 rg 271 291 536 25 re f
+0.07 0.2 0.31 rg BT /F0 13 Tf 277 299 Td (Check lab mail and referrals can be received and sent securely.) Tj ET
+0.07 0.2 0.31 rg BT /F0 13 Tf 36 254 Td (IT lead: record the time and result at each step. Keep using numbered paper notes until a clinician) Tj ET
+0.07 0.2 0.31 rg BT /F0 13 Tf 36 237 Td (confirms safe access. Reconcile all entries before restoring guest Wi-Fi or routine printing.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2849
+%%EOF

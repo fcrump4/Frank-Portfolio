@@ -1,0 +1,150 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /MediaBox [0 0 842 595] /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6409 >>
+stream
+0.02 0.42 0.43 rg BT /F1 10 Tf 34 562 Td (NORTHGATE FAMILY CLINIC     /     11.1.1                                         FRANK CRUMP) Tj ET
+0.07 0.2 0.31 rg BT /F1 24 Tf 34 529 Td (Risk triad brief) Tj ET
+0.02 0.42 0.43 rg 34 515 774 2 re f
+0.07 0.2 0.31 rg 34 473 89 22 re f
+1 1 1 rg BT /F1 10 Tf 40 481 Td (Asset) Tj ET
+0.07 0.2 0.31 rg 124 473 117 22 re f
+1 1 1 rg BT /F1 10 Tf 130 481 Td (Weakness) Tj ET
+0.07 0.2 0.31 rg 242 473 85 22 re f
+1 1 1 rg BT /F1 10 Tf 248 481 Td (Actor) Tj ET
+0.07 0.2 0.31 rg 328 473 84 22 re f
+1 1 1 rg BT /F1 10 Tf 334 481 Td (Event) Tj ET
+0.07 0.2 0.31 rg 413 473 122 22 re f
+1 1 1 rg BT /F1 10 Tf 419 481 Td (Method) Tj ET
+0.07 0.2 0.31 rg 536 473 103 22 re f
+1 1 1 rg BT /F1 10 Tf 542 481 Td (Impact) Tj ET
+0.07 0.2 0.31 rg 640 473 167 22 re f
+1 1 1 rg BT /F1 10 Tf 646 481 Td (Risk and first action) Tj ET
+0.89 0.95 0.95 rg 34 424 89 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 458 Td (Laptop and) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 445 Td (diary) Tj ET
+0.89 0.95 0.95 rg 124 424 117 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 458 Td (Exposed counter,) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 445 Td (no password or) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 432 Td (encryption) Tj ET
+0.89 0.95 0.95 rg 242 424 85 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 458 Td (Opportunist) Tj ET
+0.89 0.95 0.95 rg 328 424 84 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 458 Td (Theft) Tj ET
+0.89 0.95 0.95 rg 413 424 122 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 458 Td (Lift device and) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 445 Td (read local files) Tj ET
+0.89 0.95 0.95 rg 536 424 103 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 458 Td (300 patients) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 445 Td (exposed) Tj ET
+0.89 0.95 0.95 rg 640 424 167 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 458 Td (High - encrypt and tether) Tj ET
+0.95 0.97 0.98 rg 34 375 89 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 409 Td (EHR addresses) Tj ET
+0.95 0.97 0.98 rg 124 375 117 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 409 Td (Shared login,) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 396 Td (written password,) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 383 Td (open screens) Tj ET
+0.95 0.97 0.98 rg 242 375 85 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 409 Td (Insider or) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 396 Td (passer-by) Tj ET
+0.95 0.97 0.98 rg 328 375 84 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 409 Td (Snooping) Tj ET
+0.95 0.97 0.98 rg 413 375 122 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 409 Td (Reuse open session) Tj ET
+0.95 0.97 0.98 rg 536 375 103 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 409 Td (Safety risk, no) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 396 Td (attribution) Tj ET
+0.95 0.97 0.98 rg 640 375 167 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 409 Td (High - named logins and) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 396 Td (locks) Tj ET
+0.89 0.95 0.95 rg 34 339 89 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 360 Td (Booking data) Tj ET
+0.89 0.95 0.95 rg 124 339 117 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 360 Td (Unpatched plugin,) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 347 Td (lost admin access) Tj ET
+0.89 0.95 0.95 rg 242 339 85 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 360 Td (Criminal bots) Tj ET
+0.89 0.95 0.95 rg 328 339 84 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 360 Td (Site takeover) Tj ET
+0.89 0.95 0.95 rg 413 339 122 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 360 Td (Known upload flaw) Tj ET
+0.89 0.95 0.95 rg 536 339 103 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 360 Td (Lost bookings or) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 347 Td (leaks) Tj ET
+0.89 0.95 0.95 rg 640 339 167 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 360 Td (High - disable plugin) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 347 Td (pending fix) Tj ET
+0.95 0.97 0.98 rg 34 290 89 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 324 Td (Files and) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 311 Td (backup) Tj ET
+0.95 0.97 0.98 rg 124 290 117 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 324 Td (Attached, untested) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 311 Td (copy below) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 298 Td (bathroom) Tj ET
+0.95 0.97 0.98 rg 242 290 85 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 324 Td (Extortionist) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 311 Td (or leak) Tj ET
+0.95 0.97 0.98 rg 328 290 84 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 324 Td (Encryption or) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 311 Td (flooding) Tj ET
+0.95 0.97 0.98 rg 413 290 122 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 324 Td (Shared write access) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 311 Td (or water path) Tj ET
+0.95 0.97 0.98 rg 536 290 103 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 324 Td (Both copies lost) Tj ET
+0.95 0.97 0.98 rg 640 290 167 48 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 324 Td (High - test offline off-) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 311 Td (site copy) Tj ET
+0.89 0.95 0.95 rg 34 254 89 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 40 275 Td (Nurse mailbox) Tj ET
+0.89 0.95 0.95 rg 124 254 117 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 275 Td (No training on) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 130 262 Td (fake lab messages) Tj ET
+0.89 0.95 0.95 rg 242 254 85 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 248 275 Td (Phisher) Tj ET
+0.89 0.95 0.95 rg 328 254 84 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 334 275 Td (Account theft) Tj ET
+0.89 0.95 0.95 rg 413 254 122 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 275 Td (Lookalike sender) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 419 262 Td (and fake login) Tj ET
+0.89 0.95 0.95 rg 536 254 103 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 275 Td (Mail exposed,) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 542 262 Td (scam spreads) Tj ET
+0.89 0.95 0.95 rg 640 254 167 35 re f
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 275 Td (High - revoke sessions and) Tj ET
+0.07 0.2 0.31 rg BT /F0 10 Tf 646 262 Td (require MFA) Tj ET
+0.02 0.42 0.43 rg BT /F1 15 Tf 35 223 Td (Was this just bad luck?) Tj ET
+0.07 0.2 0.31 rg BT /F0 12 Tf 36 200 Td (The theft was foreseeable. Our laptop was an asset because it held appointment details for about 300 patients.) Tj ET
+0.07 0.2 0.31 rg BT /F0 12 Tf 36 184 Td (Leaving it by the door with no password or encryption created a vulnerability. A passing thief was a credible) Tj ET
+0.07 0.2 0.31 rg BT /F0 12 Tf 36 168 Td (threat. Move the laptop behind reception and encrypt it so a theft is less likely to expose records.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000314 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6910
+%%EOF
